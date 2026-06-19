@@ -1,0 +1,88 @@
+{
+	"id": "0b6a8d45-8f2f-44a5-aa6d-23e1d6eada44",
+	"name": "TheCollection",
+	"timestamp": "2026-06-16T04:15:56.358Z",
+	"collection_id": "55894029-688254e8-8c40-41af-8ad6-923cf18d41b6",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 0,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-06-16T04:15:54.749Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "7fe24444-acbc-44ab-a051-b09dc7a3dca2",
+			"name": "GetUser",
+			"url": "https://reqres.in/api/users?page=1",
+			"time": 538,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				538
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "e6c756b7-8d2a-4bfa-82e1-e5c1cf083e85",
+			"name": "DeleteUser",
+			"url": "https://reqres.in/api/users/2",
+			"time": 438,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				438
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "ae85c274-f7e9-42de-b2fb-bc9c8a4a3b0d",
+			"name": "POSt",
+			"url": "https://reqres.in/api/users",
+			"time": 184,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				184
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 1160,
+	"collection": {
+		"requests": [
+			{
+				"id": "7fe24444-acbc-44ab-a051-b09dc7a3dca2",
+				"method": "GET"
+			},
+			{
+				"id": "e6c756b7-8d2a-4bfa-82e1-e5c1cf083e85",
+				"method": "DELETE"
+			},
+			{
+				"id": "ae85c274-f7e9-42de-b2fb-bc9c8a4a3b0d",
+				"method": "POST"
+			}
+		]
+	}
+}
